@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Heart, Feather, Sparkles } from 'lucide-react';
 
 export default function Screen9Letter({ config }) {
-  const letterConfig = config.screen6 || config.screen7 || {};
+  const letterConfig = config.screen7 || config.screen6 || {};
   const friendName = config.friendName || 'Bestie';
   const senderName = config.senderName || 'Your Best Friend';
   const paragraphs = letterConfig.paragraphs || [];
@@ -17,7 +17,7 @@ export default function Screen9Letter({ config }) {
         className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-rose-100/80 text-rose-700 text-xs font-semibold tracking-wider uppercase mb-2"
       >
         <Feather className="w-3.5 h-3.5 text-rose-500" />
-        <span>{letterConfig.tag || 'Chapter 5 • Straight From The Heart'}</span>
+        <span>{letterConfig.tag || 'Chapter 6 • Straight From The Heart'}</span>
       </motion.div>
 
       <motion.h2

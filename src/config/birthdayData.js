@@ -113,20 +113,103 @@ Happy Birthday! Never stop shining the way you do. ❤️`
   },
 
   // -----------------------------------------------------------------------
-  // SCREEN 5: Birthday Cake with Interactive Candles
+  // SCREEN 5: Memory Gallery (Random Photos)
   // -----------------------------------------------------------------------
   screen5: {
-    tag: "Chapter 4 • The Main Ritual",
+    tag: "Chapter 4 • Scrapbook of Memories",
+    heading: "Our Memory Gallery 📸",
+    subheading: "Snapshots of laughter, adventures, and moments worth keeping forever. Tap any picture to open full view!",
+    photos: [
+      {
+        id: 1,
+        title: "Golden Hour Vibes",
+        date: "Memory #1",
+        caption: "One of those moments that always brings a smile.",
+        image: "https://picsum.photos/seed/bestie-moment-1/800/600",
+        rotation: "-2deg"
+      },
+      {
+        id: 2,
+        title: "The Best Company",
+        date: "Memory #2",
+        caption: "Never a dull second when we're hanging out.",
+        image: "https://picsum.photos/seed/bestie-moment-2/800/600",
+        rotation: "2deg"
+      },
+      {
+        id: 3,
+        title: "Moments We Cherish",
+        date: "Memory #3",
+        caption: "From quick coffee runs to talks that last for hours.",
+        image: "https://picsum.photos/seed/bestie-moment-3/800/600",
+        rotation: "-1.5deg"
+      },
+      {
+        id: 4,
+        title: "Random Talks & Laughter",
+        date: "Memory #4",
+        caption: "Laughing at the most random things together.",
+        image: "https://picsum.photos/seed/bestie-moment-4/800/600",
+        rotation: "2.5deg"
+      },
+      {
+        id: 5,
+        title: "Through Every Season",
+        date: "Memory #5",
+        caption: "Always someone I can lean on and count on.",
+        image: "https://picsum.photos/seed/bestie-moment-5/800/600",
+        rotation: "-2.5deg"
+      },
+      {
+        id: 6,
+        title: "Unplanned Adventures",
+        date: "Memory #6",
+        caption: "Spontaneous plans, good food, and pure joy.",
+        image: "https://picsum.photos/seed/bestie-moment-6/800/600",
+        rotation: "1.5deg"
+      },
+      {
+        id: 7,
+        title: "Partner in Crime",
+        date: "Memory #7",
+        caption: "Always cheering each other on no matter what.",
+        image: "https://picsum.photos/seed/bestie-moment-7/800/600",
+        rotation: "-2deg"
+      },
+      {
+        id: 8,
+        title: "Favorite Days",
+        date: "Memory #8",
+        caption: "Chapters of our friendship that will stay forever.",
+        image: "https://picsum.photos/seed/bestie-moment-8/800/600",
+        rotation: "2deg"
+      },
+      {
+        id: 9,
+        title: "Forever Besties",
+        date: "Memory #9",
+        caption: "So grateful our paths crossed and stayed connected.",
+        image: "https://picsum.photos/seed/bestie-moment-9/800/600",
+        rotation: "-1deg"
+      }
+    ]
+  },
+
+  // -----------------------------------------------------------------------
+  // SCREEN 6: Birthday Cake with Interactive Candles
+  // -----------------------------------------------------------------------
+  screen6: {
+    tag: "Chapter 5 • The Main Ritual",
     heading: "Make a Wish! 🎂",
     subheading: "Tap each candle flame or click the button below to blow them out!",
     wishPrompt: "Close your eyes, make your biggest wish, and let this year be your brightest chapter yet! ✨"
   },
 
   // -----------------------------------------------------------------------
-  // SCREEN 6: Final Birthday Letter (Handwritten-style Paper Letter)
+  // SCREEN 7: Final Birthday Letter (Handwritten-style Paper Letter)
   // -----------------------------------------------------------------------
-  screen6: {
-    tag: "Chapter 5 • Straight From The Heart",
+  screen7: {
+    tag: "Chapter 6 • Straight From The Heart",
     heading: "A Letter Just For You 📜",
     subheading: "Words of appreciation for an unforgettable friend.",
     salutation: "Dear",
@@ -144,10 +227,10 @@ Happy Birthday! Never stop shining the way you do. ❤️`
   },
 
   // -----------------------------------------------------------------------
-  // SCREEN 7: Final Surprise
+  // SCREEN 8: Final Surprise
   // -----------------------------------------------------------------------
-  screen7: {
-    tag: "Chapter 6 • The Grand Finale",
+  screen8: {
+    tag: "Chapter 7 • The Grand Finale",
     heading: "HAPPY BIRTHDAY",
     finalQuote: "Grateful for every laugh, every talk, and every year ahead with you. ❤️",
     toast: "Here's to celebrating you today, tomorrow, and through all the incredible adventures yet to come! 🥂✨",

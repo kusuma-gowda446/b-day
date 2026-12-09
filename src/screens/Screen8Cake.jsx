@@ -44,7 +44,7 @@ export default function Screen8Cake({ config }) {
     setBlownOut(false);
   };
 
-  const cakeConfig = config.screen5 || config.screen6 || config.screen8 || {};
+  const cakeConfig = config.screen6 || config.screen8 || {};
   const friendName = config.friendName || "Bestie";
 
   return (
@@ -56,7 +56,7 @@ export default function Screen8Cake({ config }) {
         className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-pink-100/80 text-pink-700 text-xs font-semibold tracking-wider uppercase mb-2"
       >
         <Sparkles className="w-3.5 h-3.5 text-pink-500" />
-        <span>{cakeConfig.tag || "Chapter 4 • The Main Ritual"}</span>
+        <span>{cakeConfig.tag || "Chapter 5 • The Main Ritual"}</span>
       </motion.div>
 
       <motion.h2

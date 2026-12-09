@@ -50,7 +50,7 @@ export default function Screen10FinalSurprise({ config, onRestart }) {
     });
   };
 
-  const finalConfig = config.screen7 || config.screen8 || config.screen10 || {};
+  const finalConfig = config.screen8 || config.screen10 || {};
 
   return (
     <div className="flex flex-col items-center justify-center text-center max-w-2xl mx-auto px-3 sm:px-4 py-3 sm:py-6 w-full">
@@ -72,7 +72,7 @@ export default function Screen10FinalSurprise({ config, onRestart }) {
         className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-pink-100/80 text-pink-700 text-xs font-semibold tracking-wider uppercase mb-2 sm:mb-3"
       >
         <Sparkles className="w-3.5 h-3.5 text-pink-500 animate-spin" style={{ animationDuration: '6s' }} />
-        <span>{finalConfig.tag || "Chapter 6 • The Grand Finale"}</span>
+        <span>{finalConfig.tag || "Chapter 7 • The Grand Finale"}</span>
       </motion.div>
 
       {/* Grand Animated Heading */}
