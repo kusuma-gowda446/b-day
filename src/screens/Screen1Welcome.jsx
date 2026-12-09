@@ -41,7 +41,7 @@ export default function Screen1Welcome({ config, onNext }) {
       >
         {config.screen1?.title || "Happy Birthday,"}{' '}
         <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-rose-500 to-amber-500 font-semibold italic">
-          {config.friendName || "Buddy"}!
+          {config.friendName || "Bestie"}!
         </span>
       </motion.h1>
 

@@ -50,7 +50,7 @@ export default function Screen10FinalSurprise({ config, onRestart }) {
     });
   };
 
-  const finalConfig = config.screen8 || config.screen10 || {};
+  const finalConfig = config.screen7 || config.screen8 || config.screen10 || {};
 
   return (
     <div className="flex flex-col items-center justify-center text-center max-w-2xl mx-auto px-3 sm:px-4 py-3 sm:py-6 w-full">
@@ -72,7 +72,7 @@ export default function Screen10FinalSurprise({ config, onRestart }) {
         className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-pink-100/80 text-pink-700 text-xs font-semibold tracking-wider uppercase mb-2 sm:mb-3"
       >
         <Sparkles className="w-3.5 h-3.5 text-pink-500 animate-spin" style={{ animationDuration: '6s' }} />
-        <span>{finalConfig.tag || "Chapter 7 • The Grand Finale"}</span>
+        <span>{finalConfig.tag || "Chapter 6 • The Grand Finale"}</span>
       </motion.div>
 
       {/* Grand Animated Heading */}
@@ -82,9 +82,9 @@ export default function Screen10FinalSurprise({ config, onRestart }) {
         transition={{ delay: 0.2 }}
         className="font-editorial text-3xl sm:text-5xl md:text-6xl text-slate-800 tracking-tight leading-tight mb-2 sm:mb-3"
       >
-        HAPPY BIRTHDAY{' '}
+        {finalConfig.heading || "HAPPY BIRTHDAY"}{' '}
         <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-rose-500 to-amber-500 font-semibold italic">
-          {config.friendName || "BUDDY"}
+          {config.friendName || "BESTIE"}
         </span>
         !
       </motion.h1>
@@ -96,7 +96,7 @@ export default function Screen10FinalSurprise({ config, onRestart }) {
         transition={{ delay: 0.3 }}
         className="font-serif italic text-lg sm:text-2xl md:text-3xl text-rose-600 mb-3 sm:mb-4 max-w-lg leading-relaxed font-semibold px-2"
       >
-        "{finalConfig.finalQuote || "Once a senior, forever my favourite person to look up to. ❤️"}"
+        "{finalConfig.finalQuote || "Grateful for every laugh, every talk, and every year ahead with you. ❤️"}"
       </motion.p>
 
       {/* Warm Toast */}
@@ -139,7 +139,7 @@ export default function Screen10FinalSurprise({ config, onRestart }) {
 
       <p className="text-[11px] text-slate-400 mt-6 sm:mt-8 flex items-center justify-center gap-1">
         <span>Handcrafted with all the love by</span>
-        <span className="font-semibold text-slate-600">{config.senderName || "Your Kiddo"}</span>
+        <span className="font-semibold text-slate-600">{config.senderName || "Your Best Friend"}</span>
         <Heart className="w-3 h-3 text-rose-400 fill-rose-400" />
       </p>
     </div>

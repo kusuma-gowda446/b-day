@@ -44,7 +44,8 @@ export default function Screen8Cake({ config }) {
     setBlownOut(false);
   };
 
-  const cakeConfig = config.screen6 || config.screen8 || {};
+  const cakeConfig = config.screen5 || config.screen6 || config.screen8 || {};
+  const friendName = config.friendName || "Bestie";
 
   return (
     <div className="flex flex-col items-center justify-center max-w-xl mx-auto px-3 sm:px-4 py-2 sm:py-6 text-center w-full">
@@ -55,7 +56,7 @@ export default function Screen8Cake({ config }) {
         className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-pink-100/80 text-pink-700 text-xs font-semibold tracking-wider uppercase mb-2"
       >
         <Sparkles className="w-3.5 h-3.5 text-pink-500" />
-        <span>{cakeConfig.tag || "Chapter 5 • The Main Ritual"}</span>
+        <span>{cakeConfig.tag || "Chapter 4 • The Main Ritual"}</span>
       </motion.div>
 
       <motion.h2
@@ -63,7 +64,7 @@ export default function Screen8Cake({ config }) {
         animate={{ opacity: 1, y: 0 }}
         className="font-editorial text-2xl sm:text-4xl md:text-5xl text-slate-800 tracking-tight mb-1"
       >
-        {cakeConfig.heading || "Make a Wish, Buddy! 🎂"}
+        Make a Wish, {friendName}! 🎂
       </motion.h2>
 
       <motion.p
@@ -133,7 +134,7 @@ export default function Screen8Cake({ config }) {
             <span>🍓</span>
           </div>
           <span className="font-handwriting text-xl sm:text-2xl text-rose-600 font-bold mt-2.5">
-            {config.friendName || "Buddy"}
+            {friendName}
           </span>
         </div>
 

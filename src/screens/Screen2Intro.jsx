@@ -4,11 +4,9 @@ import { Sparkles, Heart } from 'lucide-react';
 
 export default function Screen2Intro({ config }) {
   const lines = config.screen2?.lines || [
-    "It's funny how someone who was once just a senior in college slowly became one of the closest people in my life.",
-    "Somewhere between all the conversations, random moments and unexpected memories, you became more than just a senior.",
-    "You became a friend I could count on, a mentor I could learn from, and someone who feels like family.",
-    "I'm genuinely grateful to have you in my life, and today I hope you feel just how special you are to the people around you.",
-    "You deserve all the happiness in the world!"
+    "It's amazing how a simple friendship turns into one of the brightest parts of everyday life.",
+    "Somewhere between all the late-night talks, spontaneous plans, and shared jokes, you became my favorite person to lean on.",
+    "You deserve all the joy, laughter, and magic in the world!"
   ];
 
   return (
@@ -31,9 +29,9 @@ export default function Screen2Intro({ config }) {
         transition={{ delay: 0.2 }}
         className="font-editorial text-3xl sm:text-5xl md:text-6xl text-slate-800 tracking-tight leading-tight mb-6"
       >
-        Today is all about celebrating{' '}
+        {config.screen2?.heading || "Today is all about celebrating"}{' '}
         <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-rose-500 to-amber-500 font-semibold italic">
-          you! ❤️
+          {config.screen2?.highlight || "you! ❤️"}
         </span>
       </motion.h2>
 
@@ -69,7 +67,7 @@ export default function Screen2Intro({ config }) {
         <div className="pt-4 border-t border-pink-100/80 flex items-center justify-between text-xs text-slate-400">
           <span className="flex items-center gap-1.5 text-rose-500 font-medium">
             <Heart className="w-3.5 h-3.5 fill-rose-500" />
-            <span>Senior • Mentor • Family</span>
+            <span>{config.screen2?.badgeText || "Laughter • Trust • Best Friends"}</span>
           </span>
           <span className="font-handwriting text-base text-slate-500">From the heart</span>
         </div>
