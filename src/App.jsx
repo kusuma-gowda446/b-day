@@ -6,19 +6,18 @@ import FloatingSparkles from './components/FloatingSparkles';
 import NavigationControls from './components/NavigationControls';
 import CustomizeModal from './components/CustomizeModal';
 
-// 8 Curated Personal Screens
+// 7 Curated Personal Screens
 import Screen1Welcome from './screens/Screen1Welcome';
 import Screen2Intro from './screens/Screen2Intro';
 import Screen3Envelope from './screens/Screen3Envelope';
 import Screen4Timeline from './screens/Screen4Timeline';
-import Screen6MemoryGallery from './screens/Screen6MemoryGallery';
 import Screen8Cake from './screens/Screen8Cake';
 import Screen9Letter from './screens/Screen9Letter';
 import Screen10FinalSurprise from './screens/Screen10FinalSurprise';
 
 import { sound } from './utils/soundEffects';
 
-const TOTAL_SCREENS = 8;
+const TOTAL_SCREENS = 7;
 
 const slideVariants = {
   enter: (direction) => ({
@@ -87,12 +86,10 @@ export default function App() {
       case 4:
         return <Screen4Timeline config={config} />;
       case 5:
-        return <Screen6MemoryGallery config={config} />;
-      case 6:
         return <Screen8Cake config={config} />;
-      case 7:
+      case 6:
         return <Screen9Letter config={config} />;
-      case 8:
+      case 7:
         return <Screen10FinalSurprise config={config} onRestart={handleRestart} />;
       default:
         return <Screen1Welcome config={config} onNext={handleNext} />;

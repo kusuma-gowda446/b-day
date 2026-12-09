@@ -12,8 +12,8 @@ export default function Screen4Timeline({ config }) {
   const handleSelectChapter = (idx) => {
     sound.playPop();
     setActiveChapter(idx);
-    if (chapters[idx]?.isRasgullaSpecial) {
-      triggerRasgullaCelebration();
+    if (chapters[idx]?.isHighlight) {
+      triggerHighlightCelebration();
     }
   };
 
@@ -22,8 +22,8 @@ export default function Screen4Timeline({ config }) {
       const nextIdx = activeChapter + 1;
       sound.playPop();
       setActiveChapter(nextIdx);
-      if (chapters[nextIdx]?.isRasgullaSpecial) {
-        triggerRasgullaCelebration();
+      if (chapters[nextIdx]?.isHighlight) {
+        triggerHighlightCelebration();
       }
     }
   };
@@ -35,7 +35,7 @@ export default function Screen4Timeline({ config }) {
     }
   };
 
-  const triggerRasgullaCelebration = () => {
+  const triggerHighlightCelebration = () => {
     sound.playCelebrationHarp();
     try {
       confetti({
@@ -56,7 +56,7 @@ export default function Screen4Timeline({ config }) {
         className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-100/80 text-amber-800 text-xs font-semibold tracking-wider uppercase mb-2"
       >
         <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-        <span>{config.screen4?.tag || "Chapter 3 • Our Real Journey"}</span>
+        <span>{config.screen4?.tag || "Chapter 3 • Our Journey"}</span>
       </motion.div>
 
       <motion.h2
@@ -72,7 +72,7 @@ export default function Screen4Timeline({ config }) {
         animate={{ opacity: 1, y: 0 }}
         className="font-sans text-xs sm:text-sm text-slate-500 text-center mb-4 max-w-md px-2"
       >
-        {config.screen4?.subheading || "From a casual college introduction to an irreplaceable bond."}
+        {config.screen4?.subheading || "From our first hello to a friendship that feels like home."}
       </motion.p>
 
       {/* Chapter Selector Tabs with smooth horizontal scroll */}
@@ -105,28 +105,28 @@ export default function Screen4Timeline({ config }) {
           exit={{ opacity: 0, y: -12 }}
           transition={{ duration: 0.3 }}
           className={`glass-panel p-4 sm:p-7 rounded-3xl border shadow-xl w-full max-w-2xl text-left relative max-h-[50vh] sm:max-h-[58vh] overflow-y-auto ${
-            current.isRasgullaSpecial
+            current.isHighlight
               ? 'border-amber-300 ring-2 ring-amber-200/60 bg-gradient-to-br from-amber-50/90 via-white to-pink-50/90'
               : 'border-white/90'
           }`}
         >
-          {current.isRasgullaSpecial ? (
+          {current.isHighlight ? (
             <div className="washi-tape-gold" />
           ) : (
             <div className="washi-tape" />
           )}
 
-          {/* Special Rasgulla Banner */}
-          {current.isRasgullaSpecial && (
+          {/* Special Highlight Banner */}
+          {current.isHighlight && (
             <motion.div
               initial={{ scale: 0.95 }}
               animate={{ scale: [1, 1.02, 1] }}
               transition={{ duration: 2, repeat: Infinity }}
               className="mb-3 p-2.5 sm:p-3 rounded-2xl bg-gradient-to-r from-amber-200 via-rose-100 to-amber-200 border border-amber-300 text-amber-900 font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow-sm text-center"
             >
-              <span>🍬</span>
-              <span className="tracking-wide">⭐ THAT ONE RASGULLA! ⭐</span>
-              <span>😂</span>
+              <span>🫂</span>
+              <span className="tracking-wide">{current.highlightBanner || "⭐ CHEERS TO A LIFETIME FRIENDSHIP! ⭐"}</span>
+              <span>✨</span>
             </motion.div>
           )}
 

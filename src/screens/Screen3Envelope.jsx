@@ -23,15 +23,9 @@ export default function Screen3Envelope({ config }) {
     setIsOpen(!isOpen);
   };
 
-  const letterText = config.screen3?.letterMessage || `Some people enter our lives as seniors but slowly become family. You're that one person for me. ❤️
-
-From being someone I could learn from to becoming someone I can share everything with, you've played so many beautiful roles in my life. You've been my guide, mentor, best friend, and one person I know I can always look up to.
-
-I honestly feel lucky to have someone like you in my life. I hope life gives you all the happiness, success, peace, and love you genuinely deserve.
-
-Thank you for being you and for being such an important part of my journey.
-
-Happy Birthday! Never stop being the wonderful person you are. ❤️`;
+  const friendName = config.friendName || "Bestie";
+  const senderName = config.senderName || "Your Best Friend";
+  const letterText = config.screen3?.letterMessage || "";
 
   return (
     <div className="flex flex-col items-center justify-center text-center max-w-xl mx-auto px-3 sm:px-4 py-2 sm:py-6 w-full">
@@ -74,10 +68,10 @@ Happy Birthday! Never stop being the wonderful person you are. ❤️`;
           {/* Inner pocket lines */}
           <div className="absolute inset-0 rounded-2xl bg-gradient-to-t from-pink-200/90 to-rose-200/90 flex flex-col items-center justify-center p-3 text-center">
             <span className="font-editorial text-[10px] sm:text-xs tracking-widest text-rose-800 font-bold uppercase mb-1">
-              {config.screen3?.envelopeText || "TO MY FAVOURITE SENIOR & BUDDY"}
+              {config.screen3?.envelopeText || "TO MY FAVOURITE HUMAN"}
             </span>
             <span className="font-handwriting text-xl sm:text-2xl text-rose-700 font-semibold">
-              For You, Buddy ✨
+              For You, {friendName} ✨
             </span>
           </div>
 
@@ -113,7 +107,7 @@ Happy Birthday! Never stop being the wonderful person you are. ❤️`;
 
               <div className="flex items-center justify-between border-b border-pink-100 pb-2.5 mb-3.5">
                 <span className="font-handwriting text-xl sm:text-2xl text-rose-600 font-bold">
-                  For My Buddy ❤️
+                  For {friendName} ❤️
                 </span>
                 <span className="text-[10px] sm:text-xs text-slate-400 font-sans">
                   Special Delivery
@@ -127,7 +121,7 @@ Happy Birthday! Never stop being the wonderful person you are. ❤️`;
 
               <div className="mt-4 pt-3 border-t border-pink-100 flex items-center justify-between text-[11px] sm:text-xs">
                 <span className="font-handwriting text-lg sm:text-xl text-rose-600 font-bold">
-                  Your Kiddo ❤️
+                  {senderName} ❤️
                 </span>
                 <span className="text-slate-400 font-medium">
                   Click Next for our story →
